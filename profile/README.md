@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://blitztools.app/logo.svg" alt="JSVV SOLS LLC" width="120" />
+  <img src="https://mioffice.ai/logo.svg" alt="JSVV SOLS LLC" width="120" />
 </p>
 
 <h1 align="center">JSVV SOLS LLC</h1>
@@ -10,7 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://blitztools.app"><img src="https://img.shields.io/badge/BlitzTools-blitztools.app-2563EB?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+PHBhdGggZD0iTTEzIDEwVjNMMSAxNGgxMHY3TDIzIDEwSDEzeiIvPjwvc3ZnPg==" alt="BlitzTools" /></a>
+  <a href="https://mioffice.ai"><img src="https://img.shields.io/badge/MiOffice-mioffice.ai-0B65C2?style=for-the-badge" alt="MiOffice" /></a>
+  <a href="https://x.com/jsvvsols"><img src="https://img.shields.io/badge/X-@jsvvsols-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
 <p align="center">
@@ -26,20 +27,20 @@
 
 ## What We Build
 
-We create open-source, privacy-first tools that run entirely in the browser using WebAssembly, ONNX Runtime, and modern Web APIs. No file uploads. No server processing. No data collection.
+We create privacy-first tools that run entirely in the browser using WebAssembly, ONNX Runtime, and modern Web APIs. No file uploads. No server processing. No data collection.
 
 ---
 
 ## Projects
 
-### [BlitzTools](https://blitztools.app) — Browser-Based File Processing Suite
+### [MiOffice](https://mioffice.ai) — AI Office Suite
 
-66+ free tools for PDF, image, video, and AI processing. Everything runs client-side with WASM.
+66+ free tools for PDF, image, video, and AI processing. Everything runs client-side with WASM. Server-side AI fallback for mobile users.
 
-- [PDF Tools](https://blitztools.app/tools/pdf) — Merge, split, compress, edit, protect, convert PDFs
-- [Image Tools](https://blitztools.app/tools/image) — Compress, resize, crop, convert images
-- [Video Tools](https://blitztools.app/tools/video) — Compress, convert, trim videos with FFmpeg WASM
-- [AI Tools](https://blitztools.app/tools/ai) — Remove backgrounds, remove objects, face swap with ONNX models
+- [PDF Tools](https://mioffice.ai/tools/pdf) — Merge, split, compress, edit, protect, convert PDFs
+- [Image Tools](https://mioffice.ai/tools/image) — Compress, resize, convert images, AI background removal
+- [Video Tools](https://mioffice.ai/tools/video) — Compress, convert, trim videos with FFmpeg WASM
+- [AI Tools](https://mioffice.ai/tools/ai) — Remove backgrounds, remove objects, upscale with ONNX models
 
 ### [Notes](https://notes.voidai.wtf) — P2P Encrypted Notes
 
@@ -47,7 +48,7 @@ Real-time collaborative notes with end-to-end encryption. Built with Yjs CRDTs, 
 
 ### [Design](https://design.voidai.wtf) — P2P Design Tool
 
-Browser-based design tool powered by 11 Rust WASM modules. Collaborative editing via WebRTC. Approximately 40% of Figma's feature set, zero cloud dependency.
+Browser-based design tool powered by 11 Rust WASM modules. Collaborative editing via WebRTC. ~40% of Figma's feature set, zero cloud dependency.
 
 ### [MCP Hub](https://mcphub.voidai.wtf) — Model Context Protocol Registry
 
@@ -61,7 +62,7 @@ Discover, publish, and manage MCP servers. Built with Rust Axum backend and Next
 |-------|-----------|
 | Frontend | Next.js, TypeScript, Tailwind CSS |
 | Processing | Rust compiled to WebAssembly |
-| AI/ML | ONNX Runtime Web, Transformers.js |
+| AI/ML | ONNX Runtime (server + browser), Transformers.js |
 | Video | FFmpeg.wasm |
 | Collaboration | Yjs CRDTs, WebRTC |
 | Infrastructure | Docker, Caddy, self-hosted |
@@ -72,13 +73,13 @@ Discover, publish, and manage MCP servers. Built with Rust Axum backend and Next
 
 1. **Privacy First** — Files are processed locally. We never see your data.
 2. **No Sign-Up** — Tools work immediately. No accounts, no paywalls for core features.
-3. **Open Source** — Our tools and libraries are open source under MIT.
-4. **Performance** — Rust + WASM for near-native speed in the browser.
+3. **Performance** — Rust + WASM for near-native speed in the browser.
+4. **Hybrid AI** — Client-side WASM models with server fallback for mobile.
 
 ---
 
 <p align="center">
-  <a href="https://blitztools.app">blitztools.app</a> ·
+  <a href="https://mioffice.ai">mioffice.ai</a> ·
   <a href="https://jsvvsols.com">jsvvsols.com</a> ·
-  <a href="https://voidai.wtf">voidai.wtf</a>
+  <a href="https://x.com/jsvvsols">@jsvvsols</a>
 </p>
