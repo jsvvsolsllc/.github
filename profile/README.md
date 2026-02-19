@@ -5,7 +5,7 @@
 <h1 align="center">JSVV SOLS LLC</h1>
 
 <p align="center">
-  <strong>Building privacy-first browser tools that process everything locally.</strong><br/>
+  <strong>Building privacy-first browser applications that process everything locally.</strong><br/>
   Your files never leave your device.
 </p>
 
@@ -27,7 +27,7 @@
 
 ## What We Build
 
-We create privacy-first tools that run entirely in the browser using WebAssembly, ONNX Runtime, and modern Web APIs. No file uploads. No server processing. No data collection.
+We create privacy-first applications that run entirely in the browser using WebAssembly, ONNX Runtime, and modern Web APIs. No file uploads. No server processing. No data collection.
 
 ---
 
@@ -35,12 +35,13 @@ We create privacy-first tools that run entirely in the browser using WebAssembly
 
 ### [MiOffice](https://mioffice.ai) — AI Office Suite
 
-66+ free tools for PDF, image, video, and AI processing. Everything runs client-side with WASM. Server-side AI fallback for mobile users.
+66+ browser-based applications for PDF, image, video, and AI processing. Everything runs client-side with WASM. Server-side AI fallback for mobile users.
 
-- [PDF Tools](https://mioffice.ai/tools/pdf) — Merge, split, compress, edit, protect, convert PDFs
-- [Image Tools](https://mioffice.ai/tools/image) — Compress, resize, convert images, AI background removal
-- [Video Tools](https://mioffice.ai/tools/video) — Compress, convert, trim videos with FFmpeg WASM
-- [AI Tools](https://mioffice.ai/tools/ai) — Remove backgrounds, remove objects, upscale with ONNX models
+- [PDF Suite](https://mioffice.ai/tools/pdf) — Merge, split, compress, edit, protect, convert PDFs
+- [Image Suite](https://mioffice.ai/tools/image) — Compress, resize, convert images, AI background removal
+- [Video Suite](https://mioffice.ai/tools/video) — Compress, convert, trim videos with FFmpeg WASM
+- [AI Suite](https://mioffice.ai/tools/ai) — Remove backgrounds, remove objects, upscale with ONNX models
+- [Scanner Suite](https://mioffice.ai/tools/scanner) — Document, receipt, ID, whiteboard & QR code scanning
 
 ### [Notes](https://notes.voidai.wtf) — P2P Encrypted Notes
 
@@ -72,7 +73,7 @@ Discover, publish, and manage MCP servers. Built with Rust Axum backend and Next
 ## Philosophy
 
 1. **Privacy First** — Files are processed locally. We never see your data.
-2. **No Sign-Up** — Tools work immediately. No accounts, no paywalls for core features.
+2. **No Sign-Up** — Applications work immediately. No accounts required.
 3. **Performance** — Rust + WASM for near-native speed in the browser.
 4. **Hybrid AI** — Client-side WASM models with server fallback for mobile.
 
